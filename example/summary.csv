@@ -1,0 +1,4 @@
+shipment,samples,outside_points,gap_s,change_s,high_pair_s,low_pair_s,in_range_pair_s
+A,5,3,1800,1200,600,0,0
+B,3,2,1800,900,0,900,0
+C,0,0,3600,0,0,0,0
